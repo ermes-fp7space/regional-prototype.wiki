@@ -9,9 +9,14 @@ An overview of new features and bugfixes of the project.
 * [Web service directory](http://ermes.dlsi.uji.es:6080/arcgis/rest/services). Follow prototype folder to find services being used by the current application
 * Image services to deliver time series raster files grouped by thematic variables and year(NDVI, rice map, phenology) 
 * Map services to deliver ancillary vector data (administrative units, reference grid)
-* Monitoring task:
-* Comparing task:
-* Setting task:
+* Map overlays. Map options
+* Menu to address main RRS tasks as described in D4.3: monitoring, forecasting, alerting
+* Monitoring task allows regional users to explore data products which are relevant in crop monitoring activities. 
+* [Monitoring] main features
+* Comparing task: todo
+* [Comparing]: main features
+* Settings task: todo 
+* [Settings]: main features 
   
 # Roadmap
 This is pretty much a dump of an internal todo-list to where the project is heading. So just because a feature or bug isn't below doesn't mean it's not being worked on.
