@@ -3,7 +3,7 @@ Welcome to the regional-prototype wiki!
 # ChangeLog
 An overview of new features and bugfixes of the project.
 
-## Version [2015-03-16]
+## Version [2015-03-20]
 * [JSAPI version 3.12](http://js.arcgis.com/3.12) and [Dojo 1.10.2](https://github.com/dojo/dojo/tree/1.10.2).
 * Single configuration file in JSON to simulate user's profile data. It specifies map options (base map, operational layers, list of services for delivering data products and vector data, widgets, etc).
 * [Web service directory](http://ermes.dlsi.uji.es:6080/arcgis/rest/services). Follow prototype folder to find services being used by the current application
