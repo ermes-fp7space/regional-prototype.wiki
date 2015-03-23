@@ -17,13 +17,19 @@ An overview of new features and bugfixes of the project.
     * Italy administrative units
     * Reference grid
 * Support for map overlays
-* Added menu to cover main RRS tasks as described in D4.3: monitoring, forecasting, alerting
+* Added main menu to cover key tasks for RRS as described in D4.3 (monitoring, forecasting, alerting). Focus on monitoring.
 * Monitoring task allows regional users to explore data products which are relevant in crop monitoring activities. 
-* [Monitoring] Select one data product; Select one date, i.e. one individual raster file from the time-series collection; click on it to inspect raw value at pixel level; a temporal plot to show all values of the time-series collection at the selected pixel.
+    * Select one data product; 
+    * Select one date, i.e. one individual raster file from the time-series collection; 
+    * Click on it to inspect raw value at pixel level; 
+    * Build a temporal plot to show all values of the time-series collection for the selected pixel.
 * Comparing task allows regional users to compare two raster images by splitting the screen in two panels. 
-* [Comparing]: the raster file being visualize in the left pane, while a user can select a second raster file (first data product, then a specific date) to compare both images over the same area through a moveable vertical split
+    * By default, the raster file being currently visualized is placed in the right pane;
+    * A second raster file is selected (first data product, then a specific date) and placed in the left panel;
+    * Both images, that cover the same area, are compared through a moveable vertical split.
 * Settings task: Common settings such as change base map, printing, and add vector layers 
-* [Settings]: it allows users to select base maps layers (ESRI maps), and access to vector layers used in the regional case (grid reference, and municipalities). 
+    * Select base maps layers (ESRI maps); 
+    * Access to vector layers used in the regional case (grid reference, and municipalities). 
   
 # Roadmap
 This is pretty much a dump of an internal todo-list to where the project is heading. So just because a feature or bug isn't below doesn't mean it's not being worked on.
