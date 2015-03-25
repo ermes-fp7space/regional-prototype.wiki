@@ -27,6 +27,7 @@ An overview of new features and bugfixes of the project.
 * Added info panels to show which selection (data product & date) is currently being visualized. When two products are compared, there are two info panels for each window.  
 * When a data product is selected, the first item in the list is automatically visualized on the map 
 * Added option to clear layers 
+* Visualize high-resolution image at parcel scale for demonstration purpose
 
 ## Version [2015-03-20]
 * [JSAPI version 3.12](http://js.arcgis.com/3.12) and [Dojo 1.10.2](https://github.com/dojo/dojo/tree/1.10.2).
