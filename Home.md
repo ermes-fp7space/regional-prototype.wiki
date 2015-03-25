@@ -7,26 +7,25 @@ An overview of new features and bugfixes of the project.
 * Improvements in data services
     * Set Rice map's color to yellow
     * Set transparency to administrative areas (only boundaries are visible)
-* Set default basemap to hybrid
-* Fixed graph issues. graph disappears when data product changes
-* Added close button on the graph panel to let users explicitly close the graph
-* Show the product name & date of the map (remember which product is being visualised)
-* Change labels
+    * Show product IT/local/IT_EP_L3_Seasonal_Patterns/2014/EVI (one single file - Lorenzo shows color scheme) - PENDING
+* Map option improvements:
+    * Set default basemap to hybrid
+    * Added zooming buttons to map
+    * Added scale bar to map
+* Changed labels:
     * Select Mosaic -> Ermes product
     * Select Raster -> Date 
     * settings -> Map Settings
     * Comparison -> Product Comparison
     * Monitoring -> Crop Monitoring
-* Added zooming buttons to map
-* Added scale bar to map
 * Graphs improvements:
     * Set line visualization to risk map plot
-    * Change colour of the selected point in the plot to highlight it 
+    * Change colour of the selected point in the plot to distinguish it from the rest
     * Added axes titles 
-* Added informative panel to show which selection (data product & date) is currently being shown in the graph (red dot)
-* When a data product is selected, last late is automatically visualized on the map 
-
-* Show product IT/local/IT_EP_L3_Seasonal_Patterns/2014/EVI (one single file - Lorenzo shows color scheme) - PENDING
+    * Fixed: Graph disappears when data product changes
+    * Added close button on the graph panel to let users explicitly close the graph
+* Added informative panel to show which selection (data product & date) is currently being visualized. When two products are compared, there are tow informative panels for each window.  
+* When a data product is selected, the item with last date is automatically visualized on the map 
 
 ## Version [2015-03-20]
 * [JSAPI version 3.12](http://js.arcgis.com/3.12) and [Dojo 1.10.2](https://github.com/dojo/dojo/tree/1.10.2).
