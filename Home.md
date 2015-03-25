@@ -13,7 +13,7 @@ An overview of new features and bugfixes of the project.
     * Added zooming buttons to map
     * Added scale bar to map
 * Changed labels:
-    * Select Mosaic -> Ermes product
+    * Select Mosaic -> ERMES product
     * Select Raster -> Date 
     * settings -> Map Settings
     * Comparison -> Product Comparison
