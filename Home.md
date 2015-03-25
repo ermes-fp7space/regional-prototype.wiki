@@ -7,7 +7,7 @@ An overview of new features and bugfixes of the project.
 * Improvements in data services
     * Set Rice map's color to yellow
     * Set transparency to administrative areas (only boundaries are visible)
-    * Show product IT/local/IT_EP_L3_Seasonal_Patterns/2014/EVI (one single file - Lorenzo shows color scheme) - PENDING
+    * Added a new Image Service to serve high-resolution data (EP_L3_Seasonal_Patterns)
 * Map option improvements:
     * Set default basemap to hybrid
     * Added zooming buttons to map
@@ -24,8 +24,9 @@ An overview of new features and bugfixes of the project.
     * Added axes titles 
     * Fixed: Graph disappears when data product changes
     * Added close button on the graph panel to let users explicitly close the graph
-* Added informative panel to show which selection (data product & date) is currently being visualized. When two products are compared, there are tow informative panels for each window.  
-* When a data product is selected, the item with last date is automatically visualized on the map 
+* Added info panels to show which selection (data product & date) is currently being visualized. When two products are compared, there are two info panels for each window.  
+* When a data product is selected, the first item in the list is automatically visualized on the map 
+* Added option to clear layers 
 
 ## Version [2015-03-20]
 * [JSAPI version 3.12](http://js.arcgis.com/3.12) and [Dojo 1.10.2](https://github.com/dojo/dojo/tree/1.10.2).
